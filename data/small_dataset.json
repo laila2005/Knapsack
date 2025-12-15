@@ -1,0 +1,10 @@
+{
+  "capacity": 15,
+  "items": [
+    { "name": "item_1", "weight": 12, "value": 4 },
+    { "name": "item_2", "weight": 2, "value": 2 },
+    { "name": "item_3", "weight": 1, "value": 2 },
+    { "name": "item_4", "weight": 1, "value": 1 },
+    { "name": "item_5", "weight": 4, "value": 10 }
+  ]
+}

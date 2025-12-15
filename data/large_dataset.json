@@ -1,0 +1,25 @@
+{
+  "capacity": 250,
+  "items": [
+    { "name": "item_1", "weight": 20, "value": 80 },
+    { "name": "item_2", "weight": 25, "value": 120 },
+    { "name": "item_3", "weight": 30, "value": 140 },
+    { "name": "item_4", "weight": 15, "value": 70 },
+    { "name": "item_5", "weight": 18, "value": 85 },
+    { "name": "item_6", "weight": 40, "value": 150 },
+    { "name": "item_7", "weight": 50, "value": 200 },
+    { "name": "item_8", "weight": 10, "value": 60 },
+    { "name": "item_9", "weight": 5, "value": 30 },
+    { "name": "item_10", "weight": 22, "value": 100 },
+    { "name": "item_11", "weight": 28, "value": 130 },
+    { "name": "item_12", "weight": 35, "value": 160 },
+    { "name": "item_13", "weight": 45, "value": 180 },
+    { "name": "item_14", "weight": 12, "value": 65 },
+    { "name": "item_15", "weight": 7, "value": 40 },
+    { "name": "item_16", "weight": 2, "value": 15 },
+    { "name": "item_17", "weight": 26, "value": 125 },
+    { "name": "item_18", "weight": 33, "value": 155 },
+    { "name": "item_19", "weight": 48, "value": 190 },
+    { "name": "item_20", "weight": 19, "value": 90 }
+  ]
+}

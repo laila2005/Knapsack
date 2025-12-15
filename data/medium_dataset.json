@@ -1,0 +1,17 @@
+{
+  "capacity": 100,
+  "items": [
+    { "name": "schoolbag", "weight": 1, "value": 15 },
+    { "name": "map", "weight": 2, "value": 30 },
+    { "name": "water_bottle", "weight": 10, "value": 50 },
+    { "name": "bike", "weight": 50, "value": 140 },
+    { "name": "sleeping_bag", "weight": 15, "value": 70 },
+    { "name": "wallet", "weight": 4, "value": 60 },
+    { "name": "T-shirt", "weight": 5, "value": 40 },
+    { "name": "rope", "weight": 7, "value": 45 },
+    { "name": "camera", "weight": 6, "value": 80 },
+    { "name": "jacket", "weight": 3, "value": 40 },
+    { "name": "charger", "weight": 8, "value": 90 },
+    { "name": "airpods", "weight": 2, "value": 35 }
+  ]
+}
