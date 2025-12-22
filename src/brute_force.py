@@ -16,7 +16,7 @@ def _knapsack_recursive(items: List[Item], capacity: int, index: int) -> (int, L
     if current_item.weight > capacity:
         return value_without_item, items_without_item
     else:
-        value_with_item_base, items_with_item_base = _knapsack_recursive(
+        value_with_itemitem_base, s_with_item_base = _knapsack_recursive(
             items, capacity - current_item.weight, index - 1
         )
         value_with_item = current_item.value + value_with_item_base

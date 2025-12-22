@@ -4,7 +4,6 @@ import json
 import time
 from typing import List, Dict, Any
 
-# Import the algorithm functions from the 'src' directory
 from src.item import Item
 from src.brute_force import solve_knapsack_brute_force
 from src.greedy import solve_knapsack_greedy

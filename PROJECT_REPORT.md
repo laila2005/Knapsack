@@ -12,7 +12,6 @@
 - laila mohamed
 - Meriam Shebl
 - Mohamed Beshry
-
 ---
 
 ## Executive Summary
